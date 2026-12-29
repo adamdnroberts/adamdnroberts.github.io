@@ -10,18 +10,9 @@ lang: es
 lang_ref: research
 ---
 
-### Job Market Paper
-1. "Which Comparison Counts? Information, Benchmarking, and Electoral Accountability" *(¿Qué comparación es la que cuenta? Información, benchmarking y rendición de cuentas electoral)* <a href="/assets/pdf/JMP_AdamRoberts.pdf" target="_blank" rel="noopener noreferrer">[Artículo]</a>
-   <details>
-     <summary><strong>Resumen</strong></summary>
-     <p>
-       Los experimentos de campo presentan hallazgos mixtos sobre cómo y en qué medida la información modifica el comportamiento electoral. Muchos factores pueden explicar estos resultados dispares, pero uno que permanece poco explorado es cómo el benchmarking, es decir, la presentación de información sobre el desempeño en relación con otros gobiernos, puede cambiar su interpretación. En una encuesta preregistrada realizada en México, con componentes tanto descriptivos como experimentales, examino las preferencias de las personas encuestadas por información presentada mediante benchmarking. Encuentro que las personas encuestadas prefieren municipios de referencia que sean geográficamente cercanos, del mismo estado, más grandes que el suyo y gobernados por la misma coalición partidista que la de su propio municipio. Cuando se asignan aleatoriamente a condiciones de tratamiento que presentan las estadísticas de robos de su municipio y varían si se muestran o no referencias partidistas, encuentro que solo las comparaciones con la misma coalición modifican la intención de votar por quien ocupa el cargo, lo cual es congruente con el caso teórico en el que el electorado evalúa a los políticos según su competencia. Las creencias sobre el manejo de la delincuencia por parte de quien ocupa el cargo cambian en la misma dirección.
-     </p>
-   </details>
-   
-### Publicaciones
+### Publicaciones Revisadas por Pares
 
-1. "Geographic Representation and Information Capacity in the European Commission" *(Representación geográfica y capacidad de información en la Comisión Europea)* *European Union Politics.* <a href="https://doi.org/10.1177/14651165261494189" target="_blank" rel="noopener noreferrer">[Artículo]</a> <a href="https://doi.org/10.31235/osf.io/8vgu6_v4" target="_blank" rel="noopener noreferrer">[Pre-print]</a>
+1. <a href="https://doi.org/10.1177/14651165261494189" target="_blank" rel="noopener noreferrer">"Geographic Representation and Information Capacity in the European Commission"</a> *(Representación geográfica y capacidad de información en la Comisión Europea)* *European Union Politics.* <a href="https://doi.org/10.31235/osf.io/8vgu6_v4" target="_blank" rel="noopener noreferrer">[Pre-print]</a>
    <details>
      <summary><strong>Resumen</strong></summary>
      <p>
@@ -29,13 +20,20 @@ lang_ref: research
      </p>
    </details>
 
-
-### Artículos en Proceso de Revisión
-1. "Overcoming Uncertainty: How Voters Learn about Opposition Parties Under Competitive Authoritarian Systems" *(Superar la incertidumbre: cómo los votantes aprenden sobre los partidos de oposición en sistemas autoritarios competitivos)* *R&R, Comparative Political Studies.* <a href="https://doi.org/10.31235/osf.io/2zjmt_v2" target="_blank" rel="noopener noreferrer">[Artículo]</a>
+### Documentos de Trabajo
+1. "Overcoming Uncertainty: How Voters Learn about Opposition Parties Under Competitive Authoritarian Systems" *(Superar la incertidumbre: cómo los votantes aprenden sobre los partidos de oposición en sistemas autoritarios competitivos)* <a href="https://doi.org/10.31235/osf.io/2zjmt_v2" target="_blank" rel="noopener noreferrer">[Borrador]</a> *R&R, Comparative Political Studies.*
    <details>
      <summary><strong>Resumen</strong></summary>
      <p>
        ¿Cómo obtienen apoyo electoral los partidos de oposición en sistemas autoritarios competitivos? Elegir partidos de oposición es arriesgado cuando su posicionamiento ideológico es incierto, pero los votantes pueden reducir esta incertidumbre observando y aprendiendo de las experiencias de gobiernos subnacionales vecinos con liderazgo opositor. Examino cómo la gobernanza opositora en municipios vecinos afecta el apoyo a candidatos de oposición en elecciones municipales en México en la década de 1990. Usando un diseño de regresión discontinua de elecciones reñidas, encuentro que los municipios con exposición a vecinos gobernados por el PRD aumentaron su apoyo al PRD en 12-15 puntos porcentuales en comparación con municipios con vecinos gobernados por el PRI. Este efecto es específico del PRD y no se extiende al PAN, un partido de oposición más conocido. Estos hallazgos ofrecen perspectivas sobre cómo se difunde la información de gobernanza a través de las fronteras electorales y destacan que los partidos de oposición no son necesariamente percibidos de manera igual en sistemas autoritarios competitivos.
+     </p>
+   </details>
+
+2. "Which Comparison Counts? Crime, Benchmarking, and Electoral Accountability" *(¿Qué comparación es la que cuenta? Delincuencia, benchmarking y rendición de cuentas electoral)* <a href="/assets/pdf/JMP_AdamRoberts.pdf" target="_blank" rel="noopener noreferrer">[Borrador]</a>
+   <details>
+     <summary><strong>Resumen</strong></summary>
+     <p>
+       ¿Castiga el electorado a quienes ocupan el cargo por un mal manejo de la delincuencia? En América Latina, el electorado sitúa la delincuencia entre sus principales preocupaciones; sin embargo, en comparación con otros temas, se ha prestado menos atención a si responsabiliza a los políticos por ella. Los experimentos informativos ofrecen una forma de responder esta pregunta, pero sus hallazgos sobre si la información modifica el comportamiento electoral son mixtos. Sostengo que una razón poco explorada es el benchmarking: la manera en que el electorado responde a la información sobre el desempeño depende de los gobiernos con los que se compara. En un experimento de encuesta preregistrado en México, las personas encuestadas reciben las estadísticas de robos de su municipio junto con distintos puntos de referencia. La información desfavorable reduce el apoyo a quien ocupa el cargo en mayor medida cuando se compara con municipios gobernados por la misma coalición, la comparación que mejor aísla la competencia de quien ocupa el cargo de los factores partidistas. Estos resultados sugieren que el electorado está dispuesto a exigir cuentas a quienes ocupan el cargo por la delincuencia y subrayan la importancia de los puntos de referencia en los experimentos informativos.
      </p>
    </details>
 
